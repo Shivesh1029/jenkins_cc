@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Indian Army — Service & Honour</title>
+  <meta name="description" content="Official style single-file demo site for the Indian Army: mission, values, history and contact." />
+  <style>
+    /* Simple, modern single-file CSS */
+    :root{
+      --accent:#004b23; /* deep green */
+      --accent-2:#f4c542; /* saffron-like */
+      --bg:#f7f7f7;
+      --text:#111;
+      --card:#ffffff;
+      --maxw:1100px;
+      font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);line-height:1.5}
+    .wrap{max-width:var(--maxw);margin:0 auto;padding:28px}
+
+    header{background:linear-gradient(90deg, rgba(0,75,35,0.95), rgba(0,50,25,0.95));color:#fff;border-radius:12px;padding:28px 20px;display:flex;gap:20px;align-items:center}
+    .brand{display:flex;gap:16px;align-items:center}
+    .crest{width:74px;height:74px;border-radius:12px;background:#fff;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+    .crest img{max-width:100%;height:100%;object-fit:cover;border-radius:8px}
+    h1{font-size:1.4rem;margin:0}
+    p.lead{margin:4px 0 0;opacity:0.95}
+
+    nav{margin-left:auto}
+    nav a{color:rgba(255,255,255,0.95);text-decoration:none;margin-left:14px;font-weight:600}
+    nav a:hover{text-decoration:underline}
+
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:22px;margin:22px 0;align-items:center}
+    .card{background:var(--card);padding:20px;border-radius:12px;box-shadow:0 6px 18px rgba(20,20,20,0.06)}
+    .hero .intro h2{margin-top:0}
+    .cta{display:inline-block;margin-top:12px;padding:10px 14px;border-radius:8px;background:var(--accent);color:#fff;text-decoration:none;font-weight:700}
+
+    .stats{display:flex;gap:12px;margin-top:12px}
+    .stat{flex:1;background:linear-gradient(180deg, rgba(244,197,66,0.08), transparent);padding:10px;border-radius:10px;text-align:center}
+    .stat .n{font-weight:800;font-size:1.2rem}
+
+    section{margin:20px 0}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .feature{padding:16px;border-radius:10px;background:linear-gradient(180deg, rgba(255,255,255,0.7), rgba(250,250,250,0.7));border:1px solid rgba(0,0,0,0.04)}
+    .feature h3{margin-top:0}
+
+    .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+    .gallery img{width:100%;height:180px;object-fit:cover;border-radius:8px;border:1px solid rgba(0,0,0,0.06)}
+
+    footer{padding:18px 10px;text-align:center;color:#555;font-size:0.95rem}
+
+    /* responsive */
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr}
+      .grid{grid-template-columns:repeat(2,1fr)}
+      .gallery{grid-template-columns:repeat(2,1fr)}
+      .crest{width:60px;height:60px}
+    }
+    @media (max-width:520px){
+      .grid{grid-template-columns:1fr}
+      .gallery{grid-template-columns:1fr}
+      nav{display:none}
+      header{padding:16px}
+      .hero{gap:14px}
+    }
+
+    /* small utilities */
+    .muted{color:#666}
+    .pill{display:inline-block;padding:6px 10px;border-radius:999px;background:rgba(0,0,0,0.04);font-weight:700}
+    .contact-form input,.contact-form textarea{width:100%;padding:10px;margin-top:8px;border-radius:8px;border:1px solid #ddd}
+    .contact-form button{margin-top:8px;padding:10px 12px;border-radius:8px;border:0;background:var(--accent-2);font-weight:700}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="crest">
+          <!-- Using the uploaded image file as the crest / hero image -->
+          <img src="/mnt/data/38cca17d-8c9d-4667-a60d-f5c4762197c6.png" alt="Indian Army crest" />
+        </div>
+        <div>
+          <h1>Indian Army</h1>
+          <p class="lead">Service, Sacrifice & Sovereignty — Protecting the Nation.</p>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#missions">Missions</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <div class="hero">
+      <div class="card intro">
+        <h2>Dedicated to national defence</h2>
+        <p class="muted">The Indian Army safeguards the nation's borders, responds to natural calamities and protects citizens' freedoms with courage and discipline.</p>
+        <div class="stats">
+          <div class="stat"><div class="n">1,20,000+</div><div class="muted">Active Personnel</div></div>
+          <div class="stat"><div class="n">2500+</div><div class="muted">Active Tanks</div></div>
+          <div class="stat"><div class="n">100s</div><div class="muted">Peacekeeping Missions</div></div>
+        </div>
+        <a class="cta" href="#contact">Join / Contact</a>
+      </div>
+
+      <div class="card">
+        <h3>Quick Facts</h3>
+        <p class="muted">Established: <strong>1 April 1895</strong> (as modern organised force)<br/>Motto: <strong>Service Before Self</strong></p>
+        <div style="margin-top:12px">
+          <div class="pill">Regimental System</div>
+          <div style="height:8px"></div>
+          <div class="pill">Disaster Response</div>
+        </div>
+      </div>
+    </div>
+
+    <section id="about" class="card">
+      <h2>About the Indian Army</h2>
+      <p>The Indian Army is the land-based branch of the Indian Armed Forces. It plays a central role in national security and humanitarian missions across the country and abroad. The Army upholds values of discipline, courage, integrity and patriotism.</p>
+    </section>
+
+    <section id="missions">
+      <h2>Core Missions</h2>
+      <div class="grid">
+        <div class="feature">
+          <h3>Defence & Deterrence</h3>
+          <p>Maintain a credible combat capability to deter aggression and defend the nation's territory.</p>
+        </div>
+        <div class="feature">
+          <h3>Internal Security</h3>
+          <p>Assist civil authorities to preserve law and order when necessary.</p>
+        </div>
+        <div class="feature">
+          <h3>Disaster Relief</h3>
+          <p>Rapid response and support during natural disasters, rescue missions and humanitarian assistance.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="card">
+      <h2>Gallery</h2>
+      <p class="muted">A glimpse of service and operations.</p>
+      <div class="gallery" aria-hidden="false">
+        <!-- Using the uploaded image as a sample image in gallery -->
+        <img src="/mnt/data/38cca17d-8c9d-4667-a60d-f5c4762197c6.png" alt="Soldier on duty" />
+        <img src="/mnt/data/38cca17d-8c9d-4667-a60d-f5c4762197c6.png" alt="Troops in formation" />
+        <img src="/mnt/data/38cca17d-8c9d-4667-a60d-f5c4762197c6.png" alt="Operations" />
+      </div>
+    </section>
+
+    <section id="contact" class="card">
+      <h2>Contact & Recruitment</h2>
+      <p class="muted">For careers, recruitment and public affairs, use the contact form or call the official helpline.</p>
+
+      <div class="contact-form" style="display:grid;grid-template-columns:1fr 320px;gap:14px;margin-top:12px">
+        <div>
+          <label for="name">Name</label>
+          <input id="name" placeholder="Your full name" />
+          <label for="email">Email</label>
+          <input id="email" placeholder="you@example.com" />
+          <label for="message">Message</label>
+          <textarea id="message" rows="5" placeholder="Your message or query"></textarea>
+          <button type="button">Send Message</button>
+        </div>
+        <div class="card" style="padding:16px;align-self:start">
+          <h3>Helpline</h3>
+          <p class="muted">Call: <strong>1800-XXX-XXXX</strong><br/>Email: <strong>info@indianarmy.example</strong></p>
+          <h4 style="margin-bottom:6px">Visit</h4>
+          <p class="muted">Defence Headquarters<br/>New Delhi, India</p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="muted">&copy; Indian Army — For illustrative/demo purposes only. This single-file site uses an uploaded image at <code>/mnt/data/38cca17d-8c9d-4667-a60d-f5c4762197c6.png</code>.</footer>
+  </div>
+</body>
+</html>
